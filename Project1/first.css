@@ -1,0 +1,160 @@
+@font-face {
+  font-family: inter;
+  src: url(Assets/Inter_28pt-Regular.ttf);
+}
+@font-face {
+  font-family: general;
+  src: url(Assets/GoogleSans-Regular.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 80px;
+}
+
+nav img {
+  height: 30px;
+  width: 100px;
+}
+
+.navlinks ul {
+  font-family: inter;
+  font-weight: 400;
+  display: flex;
+  list-style: none;
+  gap: 50px;
+}
+
+.navlinks ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+button {
+    padding: 10px 18px;
+    font-size: 15px;
+    font-weight: 500;
+    background-color: #202020;
+    color: white;
+    border-style: none;
+    border-radius: 5px;
+}
+
+h1 {
+    font-family: general;
+    font-size: 155px;
+    color: white;
+    text-align: center;
+}
+
+.sec-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec-div ul {
+    margin-top: 15px;
+    font-family: inter;
+    color: white;
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 24px;
+    
+
+}
+
+.sec-div ul li {
+    background-color: #202020;
+    padding: 10px 22px;
+    border-radius: 50px;
+}
+
+#orange {
+    background-color:  #FF5A1F;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    /* margin-top: 20px; */
+    padding: 40px 0px;
+
+}
+
+.cards .box {
+    height: 420px;
+    width: 350px;
+    background-color: #111111;
+    border-radius: 20px;
+
+}
+
+.cards .box img {
+    width: 350px;
+    height: 250px;
+    border-radius: 20px;
+}
+
+.cards .box h4 {
+    background-color: #581e0b;
+    font-family: inter;
+    font-weight: 100;
+    padding: 5px 10px;
+    color:#f9906b;
+    border-radius: 20px;
+    margin-left: 10px;
+    margin-top: 10px;
+    font-weight: 500
+    
+}
+
+.cards .box1 h4 {
+    width: 60px;
+}
+.cards .box2 h4{
+    width: 60px
+}
+
+.cards .box3 h4{
+    width: 100px;
+}
+
+.cards .box h3 {
+    font-family: general;
+    color: white;
+    font-weight: 500;
+    font-size: 25px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.cards .box h5 {
+    font-family: general;
+    color:#8d8d8d;
+    font-size: 15px;
+    font-weight: 200;
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+
